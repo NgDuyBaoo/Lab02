@@ -58,14 +58,13 @@ Sau đó nhấn `a` để mở trên máy ảo bằng Expo Go.
 | Quản lý trạng thái | Biến và `setText` | `remember`, `mutableStateOf` | `setState` | `useState` |
 | Tải lại nhanh | Apply Changes | Live Edit | Hot Reload | Fast Refresh |
 | Nền tảng hỗ trợ | Android | Android (mở rộng bằng Compose Multiplatform) | Android, iOS, web, desktop | Android, iOS, web |
-| Trải nghiệm | (tự đánh giá) | (tự đánh giá) | (tự đánh giá) | (tự đánh giá) |
-
+| Trải nghiệm | Quen thuộc nhưng phải viết cả XML và Java | Code gọn, giao diện và logic cùng một chỗ | Cài đặt vất vả, Hot Reload nhanh | Cài nhanh, code ngắn, Fast Refresh tiện |
 ## Trả lời câu hỏi
 **Framework nào dễ cài đặt nhất và dễ lập trình nhất?**
-Dễ cài nhất: (ví dụ: Compose, vì đã có Android Studio). Dễ lập trình nhất: (điền và giải thích).
+Dễ cài nhất là Jetpack Compose vì dùng lại Android Studio và SDK từ Lab 01. Dễ lập trình nhất là React Native vì code ngắn, `useState` đơn giản và xem thay đổi gần như ngay lập tức.
 
 **Bạn gặp lỗi gì và đã khắc phục như thế nào?**
-Xem bảng lỗi ở trên. Mất nhiều thời gian nhất là: (điền).
+Các lỗi được liệt kê ở bảng trên. Mất nhiều thời gian nhất là cài đặt Flutter: đường dẫn Android SDK có khoảng trắng, thiếu NDK và máy ảo bị offline. Em đã tạo junction cho SDK, cài đúng phiên bản NDK và khởi động lại máy ảo.
 
 **Bạn chọn framework nào cho đồ án cuối kỳ? Vì sao?**
-(điền)
+Em chọn Flutter vì một mã nguồn chạy được trên Android và iOS, giao diện đồng nhất, có Hot Reload và môi trường đã cài đặt xong.
